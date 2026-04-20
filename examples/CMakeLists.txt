@@ -2,7 +2,7 @@
 set(examples_global_target "beman.monadics.examples")
 add_custom_target(${examples_global_target})
 
-set(examples optional)
+set(examples optional extend)
 
 if(BEMAN_MONADICS_HAVE_STD_EXPECTED)
     list(APPEND examples expected)
